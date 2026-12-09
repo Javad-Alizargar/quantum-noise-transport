@@ -1,0 +1,54 @@
+Opposite noise responses in quantum networks with identical coherent ports
+Strengthened working draft and computational records
+
+Build the manuscript from manuscript/opposite_noise_responses_strengthened
+using `tectonic manuscript.tex`. That directory contains every required
+TeX and figure input. REPRODUCE_DESIGNED_WITNESS.txt and REPRODUCE_MATCHED.txt
+describe the upstream analyses. Upstream third-party records are cited and
+fetched from their original repositories by the indicated replay commands.
+
+Run from the extracted archive root with requirements.txt installed.
+Set OPENBLAS_NUM_THREADS, OMP_NUM_THREADS, and MKL_NUM_THREADS to 1.
+
+python -X utf8 -B scripts/common_support_bound.py
+python -X utf8 -B scripts/mismatched_device_witness.py
+python -X utf8 -B scripts/digital_witness_check.py
+python -X utf8 -B scripts/two_dose_capture_probe.py
+python -X utf8 -B scripts/phase_kick_capture_probe.py
+
+All five commands use the included locked inputs without external data
+downloads. Timings depend on the processor and numerical library. Small
+floating-point differences can result from using a different platform.
+
+Results and how they are used
+
+common_support.json gives the two additional couplings, the common support,
+and the continuity bound in nominal hopping units. The manuscript uses
+the nearest-to-zero 95% numerical endpoints at RMS 0.35.
+
+mismatch/calibration_acceptance.csv gives the independent coherent screen
+and both-sign counts for Table 2. device_pairs.csv gives individual cases,
+and time_refinement.csv records independent numerical checks. The stress
+directions are reused across magnitudes. The percentages are input scales.
+
+digital/port_matched_digital_convergence.csv gives the matched compilation's
+four arm probabilities and the two signed effects at each ideal clock.
+digital/noiseless_port_convergence.csv compares the independently compiled
+and exactly port-preserving constructions. The continuous-time check is in
+digital/port_matched_direct_ode_check.csv. These are ideal probabilities.
+
+two_dose/dose_forecasts.csv gives the values for Table 3 plus numerical
+intervals on forecast error and the known-Hamiltonian predictions. The
+calibration and target ensembles have distinct seeds. The cost ratio is a
+separate independent Bernoulli model with optimized allocation of shots.
+
+phase_kick/phase_kick_coefficients.csv compares the integrated four-setting
+phase contrast with the locked 512-step commutator calculation and records
+time-grid convergence.
+This is a simulation of a prospective active calibration.
+
+The new outputs are under results/paper_strengthening. The manuscript
+contains six main six-panel figures. The inherited figure panel ledger is
+results/strong_witness/figure_panel_ledger.tsv. The optional mismatch
+diagnostic plot is stored alongside the mismatch data. The claim-linked
+citation ledger contains the 57 cited records.

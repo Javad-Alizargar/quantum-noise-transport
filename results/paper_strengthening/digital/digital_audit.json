@@ -1,0 +1,55 @@
+{
+  "scope": "Ideal number-conserving gates and capture ancilla. Modeled probabilities, no hardware data or shot noise.",
+  "timestamp_score": "First-click scores are averaged over the conditional truncated-exponential jump time within the recorded bin and discounted by uniform competing loss.",
+  "matched_coherent_compilation": "The rotated coherent half-step is the original compiled half-step conjugated by the locked interior rotation. Virtual onsite phases act in the respective physical site bases.",
+  "max_matched_noiseless_complex_port_block_difference": 5.6155374318248076e-14,
+  "units": "Clock in inverse Jstar, strengths in Jstar, all pp columns in percentage points.",
+  "locked_design_sha256": "62d6f7033b2e718e9cb36e54ce0267d00c813d16686a23d4f904cbe3f69c3e61",
+  "validation_seed": 12072643,
+  "standard_normals_sha256_little_endian_f64": "00b3f1bf1578157adba1db6190f52acf373a72f7c0f66b27e0a5f1d9f6e3d633",
+  "independent_antithetic_pairs": 2048,
+  "rms_Jstar": 0.35,
+  "original_dense_clock_Jstar_inv": 0.025,
+  "max_raw_first_click_probability_balance_error": 7.855938122247608e-13,
+  "maximum_coherent_half_step_unitarity_error": 6.661338147750939e-16,
+  "replication_error_against_archived_dense_split": {
+    "original": {
+      "test_probability_error": 4.0023540037736893e-14,
+      "control_probability_error": 3.630429290524262e-14,
+      "contrast_error_pp": 3.7569947153315297e-13
+    },
+    "rotated": {
+      "test_probability_error": 3.1086244689504383e-15,
+      "control_probability_error": 2.1094237467877974e-15,
+      "contrast_error_pp": 1.0458300891968975e-13
+    }
+  },
+  "limiting_cases": {
+    "disconnected_source_capture": 0.0,
+    "isolated_populated_sink_absolute_error": 1.7763568394002505e-15,
+    "maximum_limiting_case_probability_balance_error": 2.6645352591003757e-15
+  },
+  "unsplit_rk4": {
+    "independent_antithetic_pairs": 256,
+    "subset_first_n_pairs_in_locked_array": true,
+    "clock_refinement_Jstar_inv": [
+      0.0125,
+      0.00625
+    ],
+    "coarse_minus_fine": {
+      "original": {
+        "mean_change_pp": 4.74722087323836e-08,
+        "maximum_pair_absolute_change_pp": 2.2410179684184683e-07
+      },
+      "rotated": {
+        "mean_change_pp": 3.404188809368134e-08,
+        "maximum_pair_absolute_change_pp": 1.7393737838933276e-07
+      },
+      "interaction": {
+        "mean_change_pp": 1.3430320649544282e-08,
+        "maximum_pair_absolute_change_pp": 1.0440788095200659e-07
+      }
+    }
+  },
+  "uncertainty": "Monte Carlo standard errors and normal intervals across independent antithetic pairs, with paired common random numbers across arms and clocks."
+}

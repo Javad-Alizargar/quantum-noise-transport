@@ -1,0 +1,38 @@
+{
+  "audited_utc": "2026-12-09T01:46:51.691657+00:00",
+  "citation_count": 57,
+  "bibliography_order": "manuscript/opposite_noise_responses_acceptance_revision/references.tex",
+  "bibliography_sha256": "4a3498158e187b3e136fc7c934b754ff2cdfd8b2714bac8778bdf1de98809b75",
+  "ledger_sha256": "6df91cafe2ca1481e6e542d6356b87354784a38d886ade2f528297f8bc6f1c2e",
+  "registry_requests": [
+    "https://api.crossref.org/works?filter=doi%3A10.1529%2Fbiophysj.105.079483%2Cdoi%3A10.3389%2Ffphy.2023.1223973%2Cdoi%3A10.1063%2F5.0027994%2Cdoi%3A10.1073%2Fpnas.1702261114%2Cdoi%3A10.1038%2Fs41557-018-0060-5%2Cdoi%3A10.1126%2Fsciadv.ady6751%2Cdoi%3A10.1073%2Fpnas.1005484107%2Cdoi%3A10.1038%2Fs41467-018-03312-x%2Cdoi%3A10.1103%2Fphysrevlett.122.050501%2Cdoi%3A10.1038%2Fs41534-024-00824-x%2Cdoi%3A10.1002%2Fqute.70328%2Cdoi%3A10.1038%2Fs41467-026-73700-1%2Cdoi%3A10.1038%2Fs41467-025-67751-z%2Cdoi%3A10.1038%2Fncomms11282&rows=14&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Ccontainer-title%2Ctype%2Cvolume%2Cissue%2Cpage%2Carticle-number",
+    "https://api.crossref.org/works?filter=doi%3A10.1103%2Fphysrevlett.115.083601%2Cdoi%3A10.1088%2F1367-2630%2F14%2F10%2F105013%2Cdoi%3A10.1103%2Fphysreva.96.022330%2Cdoi%3A10.1103%2Fphysrevapplied.20.024070%2Cdoi%3A10.1103%2Fphysrevresearch.6.033252%2Cdoi%3A10.1103%2F2h1t-vbqc%2Cdoi%3A10.1021%2Facs.jpclett.7b03306%2Cdoi%3A10.1039%2Fd2cp04935j%2Cdoi%3A10.1088%2F1367-2630%2F10%2F11%2F113019%2Cdoi%3A10.1063%2F1.3002335%2Cdoi%3A10.1088%2F1367-2630%2F11%2F3%2F033003%2Cdoi%3A10.1063%2F1.3223548%2Cdoi%3A10.1021%2Fjp9032589%2Cdoi%3A10.1103%2Fphysrevlett.110.200402&rows=14&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Ccontainer-title%2Ctype%2Cvolume%2Cissue%2Cpage%2Carticle-number",
+    "https://api.crossref.org/works?filter=doi%3A10.1088%2F1751-8121%2Faad3e6%2Cdoi%3A10.1088%2F1367-2630%2F14%2F5%2F053041%2Cdoi%3A10.1103%2Fphysrevresearch.2.023294%2Cdoi%3A10.1103%2Fznwb-71hy%2Cdoi%3A10.1088%2F1367-2630%2F12%2F10%2F105012%2Cdoi%3A10.1063%2F1.4762839%2Cdoi%3A10.1088%2F1367-2630%2F16%2F11%2F113061%2Cdoi%3A10.1038%2Fs42005-025-02310-y%2Cdoi%3A10.5802%2Falco.333%2Cdoi%3A10.1103%2Fphysreva.89.030302%2Cdoi%3A10.1103%2Fphysrevlett.108.080502%2Cdoi%3A10.1088%2F1367-2630%2F11%2F10%2F103019%2Cdoi%3A10.1103%2Fphysrevlett.113.080401%2Cdoi%3A10.1103%2Fphysreva.91.052121&rows=14&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Ccontainer-title%2Ctype%2Cvolume%2Cissue%2Cpage%2Carticle-number",
+    "https://api.crossref.org/works?filter=doi%3A10.1103%2Fphysreva.94.062317%2Cdoi%3A10.1016%2Fj.patcog.2008.10.025%2Cdoi%3A10.1103%2F6yk9-17y3%2Cdoi%3A10.1038%2Fs41467-017-02298-2%2Cdoi%3A10.1103%2Fphysrevlett.113.250501%2Cdoi%3A10.1103%2Fphysreva.95.022121%2Cdoi%3A10.1103%2Fprxquantum.2.030315%2Cdoi%3A10.1088%2F1367-2630%2F15%2F9%2F095004%2Cdoi%3A10.1038%2Fnphys3115%2Cdoi%3A10.1038%2Fs41467-018-05817-x%2Cdoi%3A10.1103%2Fprxquantum.1.010305&rows=11&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Ccontainer-title%2Ctype%2Cvolume%2Cissue%2Cpage%2Carticle-number",
+    "https://api.datacite.org/dois/10.5281/zenodo.5110073",
+    "https://api.datacite.org/dois/10.48550/arxiv.1111.1062",
+    "https://api.crossref.org/works/10.1103/PhysRevA.99.032331",
+    "https://api.crossref.org/works/10.1103/PhysRevA.79.020305"
+  ],
+  "published_2025_2026": [
+    "10.1103/2h1t-vbqc",
+    "10.1103/znwb-71hy",
+    "10.1126/sciadv.ady6751",
+    "10.1103/6yk9-17y3",
+    "10.1038/s42005-025-02310-y",
+    "10.1002/qute.70328",
+    "10.1038/s41467-025-67751-z",
+    "10.1038/s41467-026-73700-1"
+  ],
+  "publisher_or_repository_checks": 14,
+  "fields": [
+    "doi",
+    "author names and order",
+    "title",
+    "journal or repository",
+    "year",
+    "volume",
+    "issue where provided",
+    "pages or article locator"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "protocol_sha256": "6d84206b5bae6836253091bbbd36bde8db84e5fae8af48333d7398d03b4a82cb",
+  "design_sha256": "62d6f7033b2e718e9cb36e54ce0267d00c813d16686a23d4f904cbe3f69c3e61",
+  "settings_per_rms": 27,
+  "by_rms": [
+    {
+      "rms": 0.15,
+      "both_expected_signs_resolved": 27,
+      "minimum_mean_effect_in_expected_direction_pp": 0.15728712400862327
+    },
+    {
+      "rms": 0.35,
+      "both_expected_signs_resolved": 27,
+      "minimum_mean_effect_in_expected_direction_pp": 0.6301404547698424
+    }
+  ],
+  "max_coherent_port_error": 2.433010126791216e-15,
+  "scope": "Hold a single designed Hamiltonian pair and its two spectra fixed, then perturb common device settings without refitting. The grid tests simultaneous sign preservation within paired coherent equivalence.",
+  "independent_integrator_checks": [
+    {
+      "network": 0,
+      "spectrum": "test",
+      "probability_balance_error": 2.120525977034049e-13,
+      "maximum_absolute_capture_difference_pp": 0.000768795295130742
+    },
+    {
+      "network": 0,
+      "spectrum": "control",
+      "probability_balance_error": 1.8762769116165146e-13,
+      "maximum_absolute_capture_difference_pp": 0.001100403821127638
+    },
+    {
+      "network": 0,
+      "spectrum": "matched_contrast",
+      "absolute_mean_contrast_difference_pp": 0.00012061073576684518
+    },
+    {
+      "network": 1,
+      "spectrum": "test",
+      "probability_balance_error": 3.285149929865838e-13,
+      "maximum_absolute_capture_difference_pp": 0.0008481665932369431
+    },
+    {
+      "network": 1,
+      "spectrum": "control",
+      "probability_balance_error": 2.2015722578316854e-13,
+      "maximum_absolute_capture_difference_pp": 0.0010196726527605948
+    },
+    {
+      "network": 1,
+      "spectrum": "matched_contrast",
+      "absolute_mean_contrast_difference_pp": 0.0002070732076303941
+    }
+  ]
+}

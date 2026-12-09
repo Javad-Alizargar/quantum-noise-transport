@@ -1,0 +1,62 @@
+{
+  "design_sha256": "62d6f7033b2e718e9cb36e54ce0267d00c813d16686a23d4f904cbe3f69c3e61",
+  "locked_units": "Jstar angular frequencies; response per unit squared RMS in units of Jstar",
+  "weak_result_by_time_steps": {
+    "512": {
+      "spectral_contrasts": [
+        0.13963413511996275,
+        -0.1396155306238604
+      ],
+      "contributions": {
+        "source": -0.012915151350413292,
+        "sink": 0.0019871849547905465,
+        "interior_common": 0.0023922997879540766,
+        "original_differential": 0.1481698017276314,
+        "rotated_differential": -0.1310798640161917,
+        "original_bridge_alone": 0.163741964816688,
+        "rotated_bridge_alone": 0.01307960318513091,
+        "original_bridge_removed": -0.1398664279475923,
+        "rotated_bridge_removed": -0.17374703336125968
+      },
+      "invariant": -0.008535666607668671
+    },
+    "1024": {
+      "spectral_contrasts": [
+        0.13963416379972304,
+        -0.13961529916743756
+      ],
+      "contributions": {
+        "source": -0.012915538455399866,
+        "sink": 0.001987185340958977,
+        "interior_common": 0.0023925397845467825,
+        "original_differential": 0.14816997712961716,
+        "rotated_differential": -0.13107948583754347,
+        "original_bridge_alone": 0.16374213543506977,
+        "rotated_bridge_alone": 0.01307961681401787,
+        "original_bridge_removed": -0.1398680574040686,
+        "rotated_bridge_removed": -0.1737470051652401
+      },
+      "invariant": -0.008535813329894105
+    }
+  },
+  "band_contrast_decomposition": {
+    "primary_enriched_1_to_2": {
+      "power_reallocation": 0.33256378527320796,
+      "original": 0.4027681783948326,
+      "rotated": 0.07560446000348335
+    },
+    "high_enriched_6p5_to_7p5": {
+      "power_reallocation": 0.2674362147267919,
+      "original": -0.0036313111073284447,
+      "rotated": -0.0022474070880080447
+    },
+    "remaining_depleted": {
+      "power_reallocation": -0.6000000000000001,
+      "original": -0.25950273216754133,
+      "rotated": -0.21297258353933568
+    }
+  },
+  "differential_basis": "Q=P2-P3 in original frame, U\u2020QU=cos(2 theta)Q-sin(2 theta)(|2><3|+|3><2|)",
+  "bridge_removal_definition": "Remove only the 2\u21943 eigenbasis matrix element of the differential operator. Its effect on the full kernel includes interference with the other matrix elements.",
+  "note": "Each band contribution is the band response multiplied by test-minus-control band power. Single-channel perturbations are diagnostic decompositions of the locked weak kernel."
+}

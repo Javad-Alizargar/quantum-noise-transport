@@ -1,0 +1,102 @@
+Matched spectral transfer for finite-time excitation capture
+Research stage with a locked synthetic comparison and exploratory
+calibration-error sensitivity
+
+Environment
+Use Python 3.10 with the versions in requirements.txt. Set
+OPENBLAS_NUM_THREADS, OMP_NUM_THREADS and MKL_NUM_THREADS to 1 before
+running. The protocol is protocols/matched_spectral_transfer.json.
+
+Reproduction from this directory
+python -m pip install -r requirements.txt
+python -X utf8 -B scripts/matched_spectral_transfer.py --start 0 --stop 12
+python -X utf8 -B scripts/matched_spectral_transfer.py --start 12 --stop 24
+python -X utf8 -B scripts/matched_spectral_transfer.py --start 24 --stop 36
+python -X utf8 -B scripts/matched_spectral_transfer.py --start 36 --stop 48
+python -X utf8 -B scripts/summarize_spectral_transfer.py
+python -X utf8 -B scripts/verify_spectral_transfer.py
+python -X utf8 -B scripts/spectral_calibration_sensitivity.py --jobs 4
+python -X utf8 -B scripts/isospectral_spectral_witness.py
+python -X utf8 -B scripts/replay_gajewski.py
+
+The first comparison run retrieves pinned source inputs if they are not
+already present. Use --offline for the comparison and Gajewski replay
+after the files have been downloaded. Original data resolve at their
+respective upstream repositories.
+Check SHA256SUMS.txt for the packaged input, code and output files.
+
+Source spectrum and controls
+The Klinger normal modes and couplings are recovered from the corrected
+and versioned Zenodo record 5110073. For a mode wavenumber nu, average the
+squared coupling over the first seven archived pigment positions. Its
+weight in the symmetrized classical covariance is proportional to that
+average times nu squared times coth(hc nu / 2kB T), with T = 300 K. The
+native covariance is projected to the common passband and normalized.
+The band retains about 61.10% of the modeled symmetrized covariance
+variance before that renormalization. The separate intrapigment term
+discussed by Klinger is outside this data record.
+https://doi.org/10.1063/5.0027994
+https://zenodo.org/records/5110073
+
+Every noise arm has the same per-site marginal RMS and the same set of
+48 represented frequencies. Sixteen equally wide bands each contain
+three equally weighted lines, with the allowed mass in any band
+between 0.0125 and 0.25. Band masses are the optimization variables.
+The FMO spectrum redistributes native band weights under these limits.
+The smooth control matches its spectral centroid within numerical
+tolerance. Flat, smooth, FMO and destination-only spectra share the same
+allowed passband. Their effective spectral widths can differ.
+The local noise processes are independent across sites. They model
+programmable classical detuning, with a symmetric frequency covariance.
+
+Transport and calculation
+Each network is represented in a single-excitation basis. Its Hamiltonian
+is in units of the root-mean-square off-diagonal hopping per site,
+J* = sqrt(sum_{i ≠ j} |H_ij|² / N). Source and sink sit at the two
+endpoints. There is uniform population loss and irreversible capture at
+the sink. Capture is the integral of the sink current through the end of
+the specified dimensionless observation time.
+
+The destination response integrates the second-order ordered noise
+kicks through coherent lossy propagation. For independent site noises
+with common per-site variance, the coefficient at each angular
+frequency corresponds to unit autocorrelation cos(omega lag). A
+weighted linear combination predicts the leading capture correction.
+The destination-only spectrum maximizes this correction under the same
+mass constraints. Its inputs are H, loss, trap, deadline and the shared
+band grid. Simulated outcomes are evaluated separately.
+
+A stochastic amplitude solver checks finite noise. Exact Fourier phase
+integrals are used in a symmetric split-step propagation with exact
+loss accounting for the diagonal step. Each arm uses the same
+standard-normal draws and antithetic pairs. Common-mode detuning,
+disconnected links, the exact trapped initial condition and total
+probability balance are checked. A separate numerical refinement samples
+the first held-out network in each of the six strata. The intervals in
+paired_intervals.csv describe the paired synthetic-network ensemble with
+stratified resampling. They do not estimate variability across devices.
+
+Coherently equivalent comparisons
+Rotate the interior sites of a four-site chain and hold the source and
+sink fixed. The rotation commutes with the sink and uniform loss, so
+the coherent propagator restricted to the two ports is unchanged at
+every time. Both chosen examples also preserve the original hopping
+scale. Physical local detuning operators remain tied to their sites.
+Co-rotation of the noise operators with the Hamiltonian restores
+capture pathwise. The audit checks time-resolved coherent capture and
+capture under a co-rotated control path.
+
+The examples were selected by the weak response on the declared
+search grid and tested with fresh simulations. Their signed effects
+demonstrate existence in the stated model. Monte Carlo intervals
+quantify sampling uncertainty for these selected pairs.
+
+Hardware context
+Gajewski et al. chose resonant forcing separately for each chain size
+and report time-averaged acceptor-side occupancy up to 200 fs. The
+replay recalculates the plotted summary statistics from the workbook.
+It documents receiver populations in a target-tuned experiment.
+Our endpoint is integrated irreversible capture under imposed
+classical noise. The source workbook and printed article distinguish
+the two measurement designs.
+https://doi.org/10.1038/s41467-026-73700-1

@@ -1,0 +1,13 @@
+{
+  "purpose": "Test the locked one-intervention witness on exactly port-equivalent four-site networks with finite nonzero shared coupling support.",
+  "added_bonds_zero_based": [[0, 2], [1, 3]],
+  "added_bond_amplitudes_over_nominal_hopping": [0.025, 0.05, 0.10],
+  "rms_over_nominal_hopping": 0.35,
+  "construction": "Add the same real epsilon to both initially missing disjoint edges in the original Hamiltonian and conjugate the result by the locked interior rotation. Keep the locked Hamiltonian units, noise spectra, loss, capture rate, and deadline.",
+  "seed": 90261357,
+  "trajectories_per_arm": 8192,
+  "pairing": "Each antithetic pair is one independent variance-estimation unit. Use common draws across the two matched spectra, two rotated networks, and prespecified edge amplitudes.",
+  "intervals": "Report marginal normal 95 percent Monte Carlo intervals and simultaneous Bonferroni 95 percent intervals over the six signed contrasts.",
+  "timestep_check": "Repeat the first 512 antithetic pairs at half the locked timestep and compare the paired contrasts. Cross-check the first 128 pairs with unsplit RK4 at the quarter timestep.",
+  "harmonized_unperturbed": "Reuse the initial child of the independent designed-pair evaluation seed 817261209 from the two-dose protocol (8192 paths per arm). Use its evaluation draw stream for all three validation doses (0.15, 0.25, 0.35), without any forecast-training draws. Verify the 0.35 results against the existing Table 3 direct simulation. Preserve the earlier seed 12072643 outputs in the archival audit."
+}

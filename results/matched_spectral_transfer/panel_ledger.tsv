@@ -1,0 +1,7 @@
+panel	question	inputs and transformation	verification
+A	Which noise spectra enter the comparison?	audit_*.json source native and constrained noise weights by band	Checksummed Klinger record and identical power, allowed support and mass bounds. Smooth-spectrum centroid equals constrained FMO centroid.
+B	How much population reaches the sink?	capture_summary.csv across 48 paired networks and two amplitudes	Independent spectral trials use shared antithetic draws, common horizon and identical loss and sink settings.
+C	Does the FMO shape outperform simpler controls?	paired_intervals.csv stratified paired network differences with 95% percentile intervals	Locked network IDs and contrasts verified. Bands are identical across arms.
+D	Can destination response predict the sign of an FMO effect?	paired_outcomes_*.csv FMO minus flat and predicted leading change	No noisy outcomes enter the kernel. Both weak and stronger conditions are displayed.
+E	Does optimizing the response improve capture?	paired_intervals.csv for response minus flat and response minus coherent	Spectral weights use the modeled destination response and common power bounds. Independent stochastic outcomes evaluate each policy.
+F	Do the two network families select the same spectrum?	audit_*.json destination-optimal masses averaged by topology	Every spectrum is checked for nonnegativity, normalization, and bounded mass per band.

@@ -1,0 +1,9 @@
+{
+  "source_article": "https://doi.org/10.1529/biophysj.105.079483",
+  "independent_source_code": "https://raw.githubusercontent.com/jwa7/quantum_HEOM/12db52fe6f00351e603848106c74bbad6396ff0a/quantum_heom/hamiltonian.py",
+  "source_code_sha256": "fbb85d2d00c26495583d97cfb070f2a924f535da5b50bf6cfecbc161c478a705",
+  "relative_energy_offset_removed_cm_inverse": 12210,
+  "matrix_sha256": "8275f417dd388f657902451d6268b521ff529a02e1d2bed1909140de26f46083",
+  "stored_unit": "cm^-1",
+  "numeric_match": true
+}

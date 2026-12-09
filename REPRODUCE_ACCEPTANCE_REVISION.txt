@@ -1,0 +1,43 @@
+Opposite noise responses in quantum networks with identical coherent ports
+Reproduction of the local-noise mechanism and shared-support tests
+
+Run the primary new computations from the archive root using Python 3.10
+and the pinned dependencies in requirements.txt. Set OPENBLAS_NUM_THREADS,
+OMP_NUM_THREADS, and MKL_NUM_THREADS to 1. These two commands require no
+remote data or account credentials.
+
+python -X utf8 -B scripts/port_mechanism_analysis.py
+python -X utf8 -B scripts/equal_support_finite_validation.py
+
+The mechanism script diagonalizes both locked Hamiltonians, verifies the
+energy and port-state weights, and computes the local-projector overlaps.
+It independently resolves the effect of the shared and differential noise
+of the two interior sites and compares the result with the locked response.
+The retained coefficients use 512 time steps, with 1024-step comparisons.
+
+The witness validation reuses the evaluation draws of the direct
+two-dose comparison. Its paired interaction and arm estimates appear in
+results/acceptance_revision/equal_support. The earlier independent
+4096-trajectory validation is archived under results/strong_witness.
+The equal-support simulation uses a distinct seed and fixed spectra
+at 0.025, 0.05 and 0.10 times the nominal hopping scale. Both sign claims
+are checked at each coupling with a joint numerical error allowance across
+all six contrasts. An independent continuous-time solver checks time steps.
+
+The public repo and Zenodo deposit contain the computational workflow.
+Third-party inputs remain available at their source repositories with
+checksums and attribution. REPRODUCE_MATCHED.txt and
+REPRODUCE_STRENGTHENED_WITNESS.txt describe the predecessor analyses and
+how to retrieve the licensed source data for replay. Original instrument
+workbooks and raw source archives are retrieved from their providers.
+
+The citation audit and its supporting fields are in
+literature/acceptance_revision_reference_audit.tsv and .json. The audit
+compares the manuscript bibliography with Crossref and DataCite, with
+additional publisher checks for the recent citations.
+
+The author review package includes the LaTeX source and figures in
+manuscript/opposite_noise_responses_acceptance_revision. Run
+scripts/build_acceptance_revision.py from the archive root to regenerate
+the revised table, bibliography and main figures 1 through 3. In the
+manuscript directory, `tectonic manuscript.tex` builds the combined PDF.

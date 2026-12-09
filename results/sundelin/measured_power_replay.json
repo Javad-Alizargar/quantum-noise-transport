@@ -1,0 +1,120 @@
+{
+  "article_doi": "10.1038/s41467-025-67751-z",
+  "data_doi": "10.6084/m9.figshare.30693494.v1",
+  "license": {
+    "registry": "https://api.datacite.org/dois/10.6084/m9.figshare.30693494.v1",
+    "recorded": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "note": "The DOI registry declares CC BY 4.0. The Figshare v2 API record's license object has null fields."
+  },
+  "input_files": [
+    {
+      "name": "PowerTransfer.npz",
+      "figshare_file_id": 59792522,
+      "url": "https://ndownloader.figshare.com/files/59792522",
+      "bytes": 2638,
+      "md5": "783b9bcaedbf2dc77c4496a7594df875",
+      "sha256": "9eb7287ba1eb7091cf8c732f422ab4e64dcd5f486e8b215a6ee9190fe20fe58e"
+    },
+    {
+      "name": "PowerTransferDiffBW.npz",
+      "figshare_file_id": 59792525,
+      "url": "https://ndownloader.figshare.com/files/59792525",
+      "bytes": 3174,
+      "md5": "8557ff0397d20a17fee3f32c2b1b006b",
+      "sha256": "8b0179add04944f5a57c9bbd4319c006c7135badacf2fdd0d24036ea1f6da453"
+    },
+    {
+      "name": "PowerTransferPSD.npz",
+      "figshare_file_id": 59792531,
+      "url": "https://ndownloader.figshare.com/files/59792531",
+      "bytes": 2406298,
+      "md5": "4f7965d6946fd32118ca519e512ea43d",
+      "sha256": "c2106b97cddbc011414e37e8f56175c09a49761baf184204bf91f12934940624"
+    }
+  ],
+  "mapping_reference": {
+    "description": "Figure 3 and archive PlotData.ipynb were inspected as source text. We rewrote the integration independently and executed no upstream code.",
+    "notebook_url": "https://ndownloader.figshare.com/files/59792528",
+    "notebook_sha256": "0973547e4c1088e1a61b3afa57be06aec0bd7ced9d278b4e428363b0071aeb3b"
+  },
+  "measurement": "Steady emitted microwave power from continuously driven symmetric and antisymmetric waveguides.",
+  "scope": "Reanalysis of existing device measurements. These data do not measure transient sink capture, FMO-to-device transfer, quantum memory, or logical error.",
+  "figure3_replay": {
+    "calibrated_dephasing_mhz": [
+      0.0,
+      0.05191123338982998,
+      0.3602249335593199,
+      0.8740811005084699,
+      1.59347973423728,
+      2.51842083474575,
+      3.648904402033879,
+      4.98493043610167
+    ],
+    "archive_spectra_per_channel_and_setting": 25,
+    "antisymmetric_no_added_noise_aw": 0.15576463269057772,
+    "antisymmetric_sampled_peak_mhz": 1.59347973423728,
+    "antisymmetric_sampled_peak_aw": 2.0145287195675188,
+    "antisymmetric_largest_tested_dephasing_aw": 1.5236391859309872,
+    "channels": {
+      "antisymmetric": {
+        "power_aw": [
+          0.15576463269057772,
+          0.6372302384996007,
+          1.349628131787051,
+          1.8701895902834311,
+          2.0145287195675188,
+          1.9886833432964302,
+          1.7690242377973204,
+          1.5236391859309872
+        ],
+        "sd_across_archived_spectra_aw": [
+          0.16751750365496454,
+          0.2297343957356377,
+          0.18360852742571404,
+          0.1831397007582126,
+          0.15024752635472358,
+          0.18636229937950421,
+          0.15322540469560408,
+          0.17469196801911238
+        ],
+        "max_absolute_replay_difference_aw": 8.881784197001252e-16
+      },
+      "symmetric": {
+        "power_aw": [
+          5.067815240103986,
+          4.387846623612874,
+          3.689170019180798,
+          2.764986220830199,
+          2.293463038765742,
+          1.7625085245473138,
+          1.2001353958796632,
+          1.2175918781324022
+        ],
+        "sd_across_archived_spectra_aw": [
+          0.48930066645078113,
+          0.5282760651490704,
+          0.43202007796847813,
+          0.49552239217826904,
+          0.6267360615004405,
+          0.5645074134159037,
+          0.562853353950827,
+          0.48427401571458223
+        ],
+        "max_absolute_replay_difference_aw": 2.6645352591003757e-15
+      }
+    }
+  },
+  "figure3_bandwidth_comparison": {
+    "reference_bandwidth_mhz": 50,
+    "comparison_bandwidth_mhz": 25,
+    "common_dephasing_settings": 14,
+    "predictor": "Use the recorded mean at the matching dephasing setting in the 50 MHz group without adjustment.",
+    "rmse_of_matching_reference_aw": 0.11187269366940118,
+    "mean_difference_25_minus_50_aw": 0.015132847861225084,
+    "max_absolute_difference_aw": 0.25555082569476717,
+    "constant_50_mhz_mean_baseline_aw": 1.3476233643696223,
+    "constant_baseline_rmse_aw": 0.834086227493597,
+    "scope": "Separate bandwidth group within one device, with a shared calibrated dephasing axis. Both bands were centered at the hybridized level splitting. The summary is descriptive and does not establish equivalence, budget-matched noise shaping, or performance on a new device."
+  }
+}

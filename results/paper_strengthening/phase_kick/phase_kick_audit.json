@@ -1,0 +1,6 @@
+{
+  "design_sha256": "62d6f7033b2e718e9cb36e54ce0267d00c813d16686a23d4f904cbe3f69c3e61",
+  "protocol_sha256": "7c591414a2e5a19c2887c704e6a093066c0cc335a652e28c643e9345aa47207d",
+  "scope": "Ideal phase-kick capture probabilities, with no hardware sampling or overhead model.",
+  "units": "Weak contrast in capture probability per squared detuning RMS in common hopping units."
+}

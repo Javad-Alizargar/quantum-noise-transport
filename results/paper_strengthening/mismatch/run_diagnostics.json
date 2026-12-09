@@ -1,0 +1,9 @@
+{
+  "design_sha256": "62d6f7033b2e718e9cb36e54ce0267d00c813d16686a23d4f904cbe3f69c3e61",
+  "protocol_sha256": "f08dc7716b6f8dd896d9af1942b8d73201b6c6d835889cae17dc56a9e513e9ce",
+  "perturbed_pair_count": 144,
+  "maximum_probability_balance_residual": 1.7925660955597778e-12,
+  "maximum_coherent_port_time_grid_change": 0.0006240158508822313,
+  "coherent_acceptance_changes_at_finer_grid": 0,
+  "maximum_time_refinement_mean_change_pp": 0.0001255997496954845
+}

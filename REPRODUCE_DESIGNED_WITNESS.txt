@@ -1,0 +1,54 @@
+Opposite noise responses in quantum networks with identical coherent ports
+Working manuscript and computational analysis
+
+The lead design is a four-site coherently equivalent pair. Selection
+uses the weak response and a declared search protocol. The held-out
+stochastic trajectories validate the selected comparison at three
+noise strengths. The perturbation grid tests shared experimental
+settings with the spectra and pair fixed.
+
+Reproduction
+Use the Python versions pinned in requirements.txt. Run from this archive
+root. Set OPENBLAS_NUM_THREADS, OMP_NUM_THREADS, and MKL_NUM_THREADS to 1.
+
+python -m pip install -r requirements.txt
+python -X utf8 -B scripts/design_isospectral_intervention.py
+python -X utf8 -B scripts/verify_strong_witness.py
+python -X utf8 -B scripts/power_isospectral_experiment.py
+python -X utf8 -B scripts/build_transport_draft.py
+python -X utf8 -B scripts/transport_support_figures.py
+
+The linked LaTeX-source package builds with tectonic manuscript.tex.
+The analysis archive includes the matching manuscript template so that
+the last two commands can regenerate the citation, table and figure
+inputs beside that template. Each archive supplies SHA256SUMS.txt.
+
+The prior matched-spectrum benchmark and calibration stress test are
+archived in results/matched_spectral_transfer. The separate document
+REPRODUCE_MATCHED.txt gives the full prior commands, including how to
+retrieve checksum-pinned repository inputs. Original downloads resolve
+at their upstream locations. The Zenodo FMO modes have DOI
+10.5281/zenodo.5110073. The independent hardware summaries resolve at
+the publisher of 10.1038/s41467-026-73700-1 and at the source of
+10.6084/m9.figshare.30693494.v1.
+
+Results and checks
+The mathematical equivalence fixes the entire coherent port block
+because the rotated Hamiltonian is conjugate by an interior-only
+unitary that commutes with the loss and sink. The computational
+records include both matrices, the complete common spectrum bounds,
+fresh finite-amplitude validation, and an independent fourth-order
+solver. The shared-settings grid changes port energies, sink rate, and
+deadline together for both networks. It is a finite grid.
+
+The hardware planning estimates use modeled capture probabilities
+and simulated effects. They are estimates for detecting two signed
+contrasts under specified shot and waveform assumptions. The hardware
+plan records coherent qualification, local spectral calibration,
+first-click capture, and bias checks separately. It describes a
+prospective test.
+
+The citation ledger records 55 individually verified references,
+their evidence roles, and their stated limitations. The manuscript
+figures use the tagged numerical outputs and the arithmetic given in
+the figure-building scripts.

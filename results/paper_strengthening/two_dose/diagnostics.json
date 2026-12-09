@@ -1,0 +1,81 @@
+{
+  "inputs": {
+    "protocols/two_dose_capture_probe.json": "92429e5d649270426aabc578925d652f7a5518ad7a027a1bf0555fa0263df987",
+    "results/strong_witness/design/locked_design.json": "62d6f7033b2e718e9cb36e54ce0267d00c813d16686a23d4f904cbe3f69c3e61",
+    "results/matched_spectral_transfer/witness/audit.json": "09138bdeb8ad1c8332b9e01c47845604401a61458205417f1f38fe97dd0220f5"
+  },
+  "cases": {
+    "designed": [
+      {
+        "rms": [
+          0.15,
+          0.25
+        ],
+        "max_probability_balance_error": 7.607248164731573e-13,
+        "paired_halving_change_pp": [
+          [
+            -5.38442541727995e-05,
+            -0.00016195874446646484
+          ],
+          [
+            -0.00011985474809112439,
+            -0.00031219609041511966
+          ]
+        ]
+      },
+      {
+        "rms": [
+          0.35,
+          0.5
+        ],
+        "max_probability_balance_error": 8.538725282392079e-13,
+        "paired_halving_change_pp": [
+          [
+            -0.00029761983354676985,
+            -0.0006547709528492577
+          ],
+          [
+            -0.000523286826044437,
+            -0.0008809610366532141
+          ]
+        ]
+      }
+    ],
+    "FMO versus flat": [
+      {
+        "rms": [
+          0.15,
+          0.25
+        ],
+        "max_probability_balance_error": 7.061018436615996e-13,
+        "paired_halving_change_pp": [
+          [
+            1.7070960769472766e-05,
+            4.4854705736653566e-05
+          ],
+          [
+            4.2962966800928065e-06,
+            1.0625529537873837e-05
+          ]
+        ]
+      },
+      {
+        "rms": [
+          0.35,
+          0.5
+        ],
+        "max_probability_balance_error": 1.0758061108617767e-12,
+        "paired_halving_change_pp": [
+          [
+            7.802301774776938e-05,
+            0.00015189028207697984
+          ],
+          [
+            6.460619929814747e-06,
+            1.9931903126526197e-05
+          ]
+        ]
+      }
+    ]
+  }
+}

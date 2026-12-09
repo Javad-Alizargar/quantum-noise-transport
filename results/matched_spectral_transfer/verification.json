@@ -1,0 +1,55 @@
+{
+  "networks_sampled": [
+    0,
+    8,
+    16,
+    24,
+    32,
+    40
+  ],
+  "cells": 48,
+  "maximum_absolute_differences": {
+    "dt_halved_difference_pp": 0.008054390903666366,
+    "frequency_nodes_doubled_difference_pp": 0.36253163091777474
+  },
+  "response_time_quadrature": [
+    {
+      "network_id": 0,
+      "coherent_absolute_error": 1.1102230246251565e-16,
+      "maximum_absolute_response_shift": 9.891866629022084e-05,
+      "policy_l1_change": 0.0
+    },
+    {
+      "network_id": 8,
+      "coherent_absolute_error": 3.3306690738754696e-16,
+      "maximum_absolute_response_shift": 3.9667815402670906e-05,
+      "policy_l1_change": 0.0
+    },
+    {
+      "network_id": 16,
+      "coherent_absolute_error": 3.946495907847236e-17,
+      "maximum_absolute_response_shift": 1.0162591218471073e-05,
+      "policy_l1_change": 0.0
+    },
+    {
+      "network_id": 24,
+      "coherent_absolute_error": 4.496403249731884e-15,
+      "maximum_absolute_response_shift": 9.587499192886817e-05,
+      "policy_l1_change": 0.0
+    },
+    {
+      "network_id": 32,
+      "coherent_absolute_error": 1.942890293094024e-15,
+      "maximum_absolute_response_shift": 5.9197161198343284e-05,
+      "policy_l1_change": 0.0
+    },
+    {
+      "network_id": 40,
+      "coherent_absolute_error": 6.106226635438361e-16,
+      "maximum_absolute_response_shift": 3.6559663350588245e-05,
+      "policy_l1_change": 0.0
+    }
+  ],
+  "frequency_pairing": "Two independent refined coefficients use the sum and difference of the original coefficient and a new independent normal. Timestep refinement integrates the same line draws.",
+  "scope": "One fixed network per design stratum, four spectra, two RMS settings."
+}

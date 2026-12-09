@@ -1,0 +1,132 @@
+{
+  "source": {
+    "article_doi": "10.1038/s41467-026-73700-1",
+    "version": "Publisher Version of Record supplementary source data linked from the article DOI",
+    "archive_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-73700-1/MediaObjects/41467_2026_73700_MOESM3_ESM.zip",
+    "archive_bytes": 1279326,
+    "archive_sha256": "7bfc68b9ca2f00e647d1c62e2ffd4222b9d163231c5572e197d16c1ee2eb5c14",
+    "workbook_member": "SourceData/figure_4.xlsx",
+    "workbook_sha256": "2e7d804a18b5855c581118a82f88369008f5cb9308092438137cb108f47bb93e",
+    "worksheets": {
+      "individual_values": "Full Data",
+      "published_summary": "Panel b"
+    }
+  },
+  "observation": "Time-averaged acceptor-side electron-transfer probability over 0 to 200 fs of simulated time on IBM Aachen. Equation (9) integrates acceptor-side populations and divides by the observation time.",
+  "design": "The authors selected a different vibronic-resonant driving force for each chain size N. There are ten hardware simulations with vibronic coupling and three without per size. The coupled circuits use N additional qubits for vibrational modes. Archive indices number observations within each size and condition. The experiments share IBM Aachen, with qubit registers and calibration varying across runs.",
+  "interpretation": "This compares coupling on versus off at author-selected target resonances. The curves over detuning in Figure 4a are classical simulations. The tested intervention uses vibrational pseudomodes whose effective damping comes from intrinsic hardware dissipation. Testing transport under matched injected spectra on held-out networks requires a separate spectral intervention and a corresponding endpoint.",
+  "hardware_outcomes": 104,
+  "plotted_hardware_statistics_reproduced": 48,
+  "maximum_absolute_summary_discrepancy": 5.551115123125783e-17,
+  "difference_in_medians_range_percentage_points": [
+    9.576524841282682,
+    21.15399242062636
+  ],
+  "sizes_with_all_observed_coupled_outcomes_above_all_uncoupled_outcomes": 8,
+  "summary": [
+    {
+      "chain_size": 3,
+      "with_count": 10,
+      "with_median": 0.2394295342854289,
+      "with_min": 0.192832455150491,
+      "with_max": 0.2573794032132697,
+      "without_count": 3,
+      "without_median": 0.02788961007916533,
+      "without_min": 0.02716357243943627,
+      "without_max": 0.02864029369116079,
+      "difference_in_medians_percentage_points": 21.15399242062636,
+      "separation_of_with_min_from_without_max_percentage_points": 16.41921614593302
+    },
+    {
+      "chain_size": 4,
+      "with_count": 10,
+      "with_median": 0.12616233788377723,
+      "with_min": 0.1052002652177952,
+      "with_max": 0.1499065643676782,
+      "without_count": 3,
+      "without_median": 0.0303970894709504,
+      "without_min": 0.02825120438855981,
+      "without_max": 0.03412930988896878,
+      "difference_in_medians_percentage_points": 9.576524841282682,
+      "separation_of_with_min_from_without_max_percentage_points": 7.107095532882643
+    },
+    {
+      "chain_size": 5,
+      "with_count": 10,
+      "with_median": 0.21062117622431464,
+      "with_min": 0.1630665096296029,
+      "with_max": 0.3030999499185775,
+      "without_count": 3,
+      "without_median": 0.03660836632419582,
+      "without_min": 0.03568278392452508,
+      "without_max": 0.03886859255230452,
+      "difference_in_medians_percentage_points": 17.401280990011884,
+      "separation_of_with_min_from_without_max_percentage_points": 12.419791707729837
+    },
+    {
+      "chain_size": 6,
+      "with_count": 10,
+      "with_median": 0.20818859495808145,
+      "with_min": 0.1732679539645504,
+      "with_max": 0.3001091881524928,
+      "without_count": 3,
+      "without_median": 0.04589928711476889,
+      "without_min": 0.0413199394070207,
+      "without_max": 0.04755099699966709,
+      "difference_in_medians_percentage_points": 16.228930784331254,
+      "separation_of_with_min_from_without_max_percentage_points": 12.57169569648833
+    },
+    {
+      "chain_size": 7,
+      "with_count": 10,
+      "with_median": 0.16922972711081136,
+      "with_min": 0.147355008531463,
+      "with_max": 0.216290392303805,
+      "without_count": 3,
+      "without_median": 0.04142786810498235,
+      "without_min": 0.03834012522044841,
+      "without_max": 0.04667604534598782,
+      "difference_in_medians_percentage_points": 12.780185900582902,
+      "separation_of_with_min_from_without_max_percentage_points": 10.067896318547517
+    },
+    {
+      "chain_size": 8,
+      "with_count": 10,
+      "with_median": 0.21975179099008052,
+      "with_min": 0.1701686048296613,
+      "with_max": 0.2337933011039509,
+      "without_count": 3,
+      "without_median": 0.04263628169956256,
+      "without_min": 0.04049505404666325,
+      "without_max": 0.04712303508579173,
+      "difference_in_medians_percentage_points": 17.711550929051796,
+      "separation_of_with_min_from_without_max_percentage_points": 12.304556974386959
+    },
+    {
+      "chain_size": 9,
+      "with_count": 10,
+      "with_median": 0.17114404646455106,
+      "with_min": 0.1478655968764433,
+      "with_max": 0.2746664128308409,
+      "without_count": 3,
+      "without_median": 0.04397086834134051,
+      "without_min": 0.04127155759988638,
+      "without_max": 0.04538271793634779,
+      "difference_in_medians_percentage_points": 12.717317812321054,
+      "separation_of_with_min_from_without_max_percentage_points": 10.24828789400955
+    },
+    {
+      "chain_size": 10,
+      "with_count": 10,
+      "with_median": 0.22256834669681755,
+      "with_min": 0.1811166667614666,
+      "with_max": 0.2627160689253328,
+      "without_count": 3,
+      "without_median": 0.05276552148481368,
+      "without_min": 0.04240334924420302,
+      "without_max": 0.1143443629960554,
+      "difference_in_medians_percentage_points": 16.980282521200387,
+      "separation_of_with_min_from_without_max_percentage_points": 6.67723037654112
+    }
+  ]
+}

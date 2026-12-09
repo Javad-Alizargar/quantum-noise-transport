@@ -1,0 +1,37 @@
+figure	panel	question_or_quantity	input_relative_to_stage_folder	transformation	verification
+1 Designed sign reversal	A	Original Hamiltonian	design/locked_design.json	Read normalized original entries without rounding except display	Trace removed and off-diagonal RMS equals one
+1 Designed sign reversal	B	Rotated interior	design/locked_design.json	Read normalized rotated entries with the same color limits	Interior orthogonal rotation preserves eigenvalues, port blocks and hopping scale
+1 Designed sign reversal	C	Coherent capture	design/locked_design.json	Overlay original and rotated deadline trajectories	Closed-form similarity and maximum numerical block discrepancy are recorded
+1 Designed sign reversal	D	Matched spectral control	design/locked_design.json	Plot common test and flat band masses	Both sum to one and have centroid 4 with the same floor and cap
+1 Designed sign reversal	E	Weak response by band	design/locked_design.json	Read signed band kernels before applying the spectra	Winner recomputed at refined quadrature
+1 Designed sign reversal	F	Change in capture	design/finite_noise_validation.csv	Plot paired test-minus-flat means, numerical intervals and weak predictions	Fresh trajectories after design selection and a separate exact-output rerun
+2 Robustness to shared settings	A	Original, negative port detuning	robustness/shared_settings_grid.csv	Filter original network, RMS 0.35, and port detuning −0.2	Same coupled waveform seed and unchanged spectra
+2 Robustness to shared settings	B	Original, zero port detuning	robustness/shared_settings_grid.csv	Filter original network, RMS 0.35, and port detuning zero	Compare sink rate and deadline under matched coherent ports
+2 Robustness to shared settings	C	Original, positive port detuning	robustness/shared_settings_grid.csv	Filter original network, RMS 0.35, and port detuning +0.2	Score in intended sign direction
+2 Robustness to shared settings	D	Rotated, negative port detuning	robustness/shared_settings_grid.csv	Filter rotated network, RMS 0.35, and port detuning −0.2	Negative-direction raw contrast is displayed with positive intended orientation
+2 Robustness to shared settings	E	Rotated, zero port detuning	robustness/shared_settings_grid.csv	Filter rotated network, RMS 0.35, and port detuning zero	Fixed test/control allocation across every cell
+2 Robustness to shared settings	F	Rotated, positive port detuning	robustness/shared_settings_grid.csv	Filter rotated network, RMS 0.35, and port detuning +0.2	Coherent complex block checked throughout the grid
+3 Held-out benchmark	A	Spectra under common passband	../matched_spectral_transfer/audit_00_12.json	Compare native and capped FMO with flat and same centroid	Source and normalization checks in archived audit
+3 Held-out benchmark	B	Capture in held-out networks	../matched_spectral_transfer/capture_summary.csv	Display paired-arm network averages at the two amplitudes	48 locked network IDs and capture range verified
+3 Held-out benchmark	C	FMO spectral effect	../matched_spectral_transfer/paired_intervals.csv	Plot FMO minus each of three matched controls	95% stratified network-resampling intervals
+3 Held-out benchmark	D	Predicted versus simulated effect	../matched_spectral_transfer/response_prediction.csv	Compare signed finite-time prediction with simulated FMO-minus-flat	All locked networks retained and no outcome-based tuning
+3 Held-out benchmark	E	Destination response advantage	../matched_spectral_transfer/paired_intervals.csv	Summarize response minus flat and coherent	Same assigned spectra and forward trajectory engine
+3 Held-out benchmark	F	Destination-selected spectra	../matched_spectral_transfer/audit_*.json	Average selected band masses by topology	No budget or passband changes by topology
+4 Calibration sensitivity	A	Realized calibration errors	../matched_spectral_transfer/calibration/paired_outcomes.csv	Show centered RMS deviations versus assigned error level	Same standardized draw scaled across levels
+4 Calibration sensitivity	B	Noisy model versus FMO	../matched_spectral_transfer/calibration/contrasts.csv	Compare plug-in response with FMO	Evaluate chosen spectra on original true Hamiltonians
+4 Calibration sensitivity	C	Value of exact site energies	../matched_spectral_transfer/calibration/contrasts.csv	Compare known Hamiltonian and estimated-Hamiltonian selection	Use paired synthetic configurations
+4 Calibration sensitivity	D	Noisy model versus flat	../matched_spectral_transfer/calibration/contrasts.csv	Compare plug-in response with flat	Variance and passband matched
+4 Calibration sensitivity	E	Averaged versus plug-in	../matched_spectral_transfer/calibration/contrasts.csv	Compare averaged and point response under one error model	Nominal covariance inputs and uncertainty seeds are archived
+4 Calibration sensitivity	F	FMO versus flat mixture	../matched_spectral_transfer/calibration/contrasts.csv	Compare the two equal mixtures of an otherwise identical policy	The averaged destination half stays fixed
+5 FMO witness	A	Flat comparison coherent pair	../matched_spectral_transfer/witness/audit.json	Overlay computed coherent trajectories	Analytic equivalence and numerical error archived
+5 FMO witness	B	Centroid comparison coherent pair	../matched_spectral_transfer/witness/audit.json	Overlay trajectories for the second fixed pair	Same hopping scale and complex endpoint equivalence
+5 FMO witness	C	Effect relative to flat	../matched_spectral_transfer/witness/capture_witnesses.csv	Plot weak predictions and independent simulated contrasts	Retain sign failure at higher RMS
+5 FMO witness	D	Effect relative to same centroid	../matched_spectral_transfer/witness/capture_witnesses.csv	Plot identical matched spectrum comparison in both networks	Nominal 95% numerical intervals over antithetic pairs
+5 FMO witness	E	Spectral controls	../matched_spectral_transfer/witness/audit.json	Plot FMO, matched-centroid and flat masses	Uses same band representation across pairs
+5 FMO witness	F	Numerical invariance checks	../matched_spectral_transfer/witness/audit.json	Plot maximum coherent capture and co-rotated path discrepancies	Both agree to fixed numerical precision
+6 Hardware context and planning	A	Vibronic transfer on IBM hardware	../gajewski/figure4_size_summary.csv	Display source medians and source replicate ranges	All 48 plotted summaries independently reconstructed
+6 Hardware context and planning	B	Measured circuit emission	../sundelin/measured_power_replay.csv	Display antisymmetric channel power and archived standard deviations	Reintegrate deposited spectra with recorded conventions
+6 Hardware context and planning	C	Ideal shots per contrast	hardware/independent_shot_budget.csv	Plot contrast-specific shot estimates for FMO and designed comparisons	Two directional tests at 0.05 and target joint power at least 80% in the stated ideal model
+6 Hardware context and planning	D	Total ideal shot count	hardware/independent_shot_budget.csv	Sum contrast-specific four-arm counts across guard settings	Positivity and negative effects use their own simulated control probabilities
+6 Hardware context and planning	E	Waveform blocks and bias	hardware/interleaved_waveform_budget.csv	Show block count versus assumed block SD and bias guard	Holds 256 outcomes per arm per block
+6 Hardware context and planning	F	Total shots with clustering	hardware/interleaved_waveform_budget.csv	Compare prospective total shots at 64 or 256 outcomes per arm per block	Uses the designed interval-limit case

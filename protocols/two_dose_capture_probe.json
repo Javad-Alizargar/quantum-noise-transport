@@ -1,0 +1,12 @@
+{
+  "scope": "Prespecified numerical calibration comparison on two previously selected witnesses. The FMO-versus-flat pair is a known finite-amplitude stress case, not an unseen network.",
+  "calibration_rms": [0.15, 0.25],
+  "evaluation_rms": [0.35, 0.50],
+  "calibration_seed": 815261209,
+  "evaluation_seed": 817261209,
+  "walkers_per_arm": 8192,
+  "shared_draws": "Antithetic Fourier draws shared across amplitudes, spectra and matrices within each pair and stage. Distinct child streams by pair and independent stages.",
+  "comparators": ["known-H quadratic coefficient", "single lowest dose", "two doses with linear extrapolation of contrast divided by variance"],
+  "metrics": ["fresh direct contrast", "forecast minus fresh contrast with pointwise numerical intervals", "sign agreement", "ideal independent Bernoulli budget multiplier at equal variance, ignoring forecast bias"],
+  "convergence": "Use the first 512 antithetic pairs of each stage for a paired timestep-halving comparison at every dose and network."
+}

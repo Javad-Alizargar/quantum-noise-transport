@@ -1,0 +1,14 @@
+{
+  "scope": "Hold a single designed Hamiltonian pair and its two spectra fixed, then perturb common device settings without refitting. The grid tests simultaneous sign preservation within paired coherent equivalence.",
+  "common_source_minus_sink_detuning_over_hopping": [-0.2, 0.0, 0.2],
+  "sink_rate_over_hopping": [0.8, 1.0, 1.2],
+  "deadline_times_hopping": [10.0, 12.0, 14.0],
+  "noise_rms_over_hopping": [0.15, 0.35],
+  "walkers": 2048,
+  "trajectory_seed": 129120712,
+  "crosscheck_seed": 423120912,
+  "crosscheck_trajectories": 64,
+  "independent_rk4_dt": 0.0125,
+  "analysis": "Check the design's primary weak RMS and the higher declared RMS using its integration step. Add the same signed source-minus-sink diagonal detuning to both networks. Preserve common loss, noise variance, spectra and topology. Estimate paired test-minus-control capture and nominal 95% numerical intervals over antithetic pairs. Use the same standard normal draws across all conditions.",
+  "selection_limit": "This is a stress test of the frozen pair on a specified grid. The intervals are Monte Carlo intervals, not confidence bounds for fabricated devices or simultaneous bands over the grid."
+}

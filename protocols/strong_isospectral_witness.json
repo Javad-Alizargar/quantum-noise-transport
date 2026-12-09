@@ -1,0 +1,29 @@
+{
+  "scope": "Synthetic design and finite-noise verification of one coherently equivalent four- to six-site pair. Candidate ranking uses only the weak kernel, never the verification trajectories.",
+  "prior_protocol": "matched_spectral_transfer.json",
+  "band_design": "One common test spectrum versus one common flat spectrum. Equal total mass and angular-frequency centroid. Identical frequency lines, positive band floor and cap, and common per-site RMS.",
+  "four_site_grid": {
+    "onsite_1": [0, 1, 2, 3, 4],
+    "onsite_2": [-4, -2, -1, 0, 1, 2, 4],
+    "sink_onsite": [-3, -1, 0, 1, 3],
+    "bonds": [[1, 1, 1], [1, 0.55, 1], [1, 1, 0.55], [0.55, 1, 1], [1, 1.35, 1]]
+  },
+  "larger_chains": {
+    "sizes": [5, 6],
+    "count_per_size": 128,
+    "seed": 30261209,
+    "onsite_grid": [-4, -3, -2, -1, 0, 1, 2, 3, 4],
+    "bond_grid": [0.55, 0.75, 1, 1.2, 1.35]
+  },
+  "rotation": "For adjacent interior energies a and d and hopping b, use atan((a-d)/(2b)). This swaps onsite energies and preserves the interior bond and exterior-to-interior coupling norms.",
+  "coherent_capture_bounds": [0.15, 0.85],
+  "search_quadrature_steps": 80,
+  "verification_quadrature_steps": 512,
+  "optimization": "For each pair and each orientation, maximize the smaller signed coefficient of test minus flat. Choose the largest margin. Stable iteration order breaks ties at 1e-12. Refine only the winner after ranking.",
+  "primary_rms": 0.15,
+  "noise_rms_levels": [0.15, 0.25, 0.35],
+  "validation_seed": 12072643,
+  "walkers": 4096,
+  "fine_step_factor": 0.5,
+  "stricter_time_check_max_pp": 0.05
+}

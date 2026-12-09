@@ -1,0 +1,98 @@
+{
+  "quadrature_ranked_single_witness": true,
+  "validation_seed": 12072643,
+  "maximum_probability_balance_error": 4.860556401808935e-13,
+  "contrasts": [
+    {
+      "network": "original",
+      "rms": 0.15,
+      "test_capture": 0.23285915249641753,
+      "control_capture": 0.2300945319688855,
+      "weak_prediction_pp": 0.3141768040199163,
+      "mean_pp": 0.27646205275320584,
+      "mc_se_pp": 0.017352572482259524,
+      "mc_lo_pp": 0.2424510106879772,
+      "mc_hi_pp": 0.31047309481843455
+    },
+    {
+      "network": "rotated",
+      "rms": 0.15,
+      "test_capture": 0.22329465040919763,
+      "control_capture": 0.22625324660299556,
+      "weak_prediction_pp": -0.3141349439036879,
+      "mean_pp": -0.29585961937979577,
+      "mc_se_pp": 0.007276578409561184,
+      "mc_lo_pp": -0.31012171306253566,
+      "mc_hi_pp": -0.2815975256970559
+    },
+    {
+      "network": "original",
+      "rms": 0.25,
+      "test_capture": 0.2543422395968773,
+      "control_capture": 0.2476534470279521,
+      "weak_prediction_pp": 0.8727133444997676,
+      "mean_pp": 0.6688792568925241,
+      "mc_se_pp": 0.04264071633592598,
+      "mc_lo_pp": 0.5853034528741091,
+      "mc_hi_pp": 0.752455060910939
+    },
+    {
+      "network": "rotated",
+      "rms": 0.25,
+      "test_capture": 0.23005655945655812,
+      "control_capture": 0.23757503116357903,
+      "weak_prediction_pp": -0.872597066399133,
+      "mean_pp": -0.7518471707020908,
+      "mc_se_pp": 0.019417742574259014,
+      "mc_lo_pp": -0.7899059461476385,
+      "mc_hi_pp": -0.7137883952565433
+    },
+    {
+      "network": "original",
+      "rms": 0.35,
+      "test_capture": 0.28288649776385016,
+      "control_capture": 0.27212655100508454,
+      "weak_prediction_pp": 1.710518155219544,
+      "mean_pp": 1.0759946758765644,
+      "mc_se_pp": 0.07141731878754227,
+      "mc_lo_pp": 0.9360167310529814,
+      "mc_hi_pp": 1.2159726207001473
+    },
+    {
+      "network": "rotated",
+      "rms": 0.35,
+      "test_capture": 0.2410398376516235,
+      "control_capture": 0.2539722559684412,
+      "weak_prediction_pp": -1.7102902501423005,
+      "mean_pp": -1.2932418316817662,
+      "mc_se_pp": 0.036582808780063744,
+      "mc_lo_pp": -1.364944136890691,
+      "mc_hi_pp": -1.2215395264728413
+    }
+  ],
+  "maximum_timestep_halving_contrast_change_pp": 0.002190739956635032,
+  "difference_in_effects_original_minus_rotated": [
+    {
+      "rms": 0.15,
+      "mean_pp": 0.5723216721330017,
+      "mc_se_pp": 0.014721309599602658,
+      "mc_lo_pp": 0.5434679053177806,
+      "mc_hi_pp": 0.6011754389482229
+    },
+    {
+      "rms": 0.25,
+      "mean_pp": 1.4207264275946152,
+      "mc_se_pp": 0.035127690703795254,
+      "mc_lo_pp": 1.3518761538151765,
+      "mc_hi_pp": 1.489576701374054
+    },
+    {
+      "rms": 0.35,
+      "mean_pp": 2.3692365075583304,
+      "mc_se_pp": 0.05667721386931132,
+      "mc_lo_pp": 2.25814916837448,
+      "mc_hi_pp": 2.4803238467421806
+    }
+  ],
+  "interval_scope": "Approximate 95% Monte Carlo numerical interval across independent antithetic pairs. Common paths across arms, strengths, time steps and two networks."
+}
